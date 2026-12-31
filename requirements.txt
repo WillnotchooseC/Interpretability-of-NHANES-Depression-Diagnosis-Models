@@ -1,0 +1,13 @@
+# Reported versions for the L4 experiments. Use a compatible Linux CUDA environment.
+torch==2.9.1
+transformers==4.57.1
+sglang==0.5.9
+# Additional dependencies inferred from source. Original versions unconfirmed.
+peft
+accelerate
+bitsandbytes
+datasets
+requests
+neo4j
+numpy
+scipy

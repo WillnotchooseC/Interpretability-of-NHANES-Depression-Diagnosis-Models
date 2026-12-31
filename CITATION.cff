@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: If your work draws on the method or results in this paper, the publication details are
+  below. For software reuse, please also identify the exact release or commit used.
+type: software
+title: Interpretability-of-NHANES-Depression-Diagnosis-Models
+authors:
+- name: Interpretability-of-NHANES-Depression-Diagnosis-Models contributors
+repository-code: https://github.com/WillnotchooseC/Interpretability-of-NHANES-Depression-Diagnosis-Models
+preferred-citation:
+  type: article
+  title: Enhancing Interpretability of Depression Diagnosis Models With LLM-Generated Chain-of-Thought
+    Explanations
+  authors:
+  - given-names: Lei
+    family-names: Yao
+  - given-names: Susan
+    family-names: McRoy
+  journal: IEEE Access
+  volume: 14
+  year: 2026
+  start: 178773
+  end: 178787
+  publisher:
+    name: IEEE
+  doi: 10.1109/ACCESS.2026.3752747
+  url: https://doi.org/10.1109/ACCESS.2026.3752747
