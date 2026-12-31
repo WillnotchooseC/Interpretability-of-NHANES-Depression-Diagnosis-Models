@@ -4,7 +4,11 @@
 
 Lei Yao and Susan McRoy · *IEEE Access* 14 (2026), 178773–178787 · [DOI](https://doi.org/10.1109/ACCESS.2026.3752747) · [Citation](CITATION.cff)
 
-**Which features mattered most to this prediction, and would a different classifier give the same explanation?** We turned predictions and SHAP feature contributions from four classifiers trained at five class ratios into a Neo4j graph. The case study uses NHANES data. A language model breaks a question into smaller requests, queries the graph, and explains what the retrieved records show.
+![For one NHANES case, the strongest local contributions were total cholesterol for logistic regression (+0.240 SHAP), blood lead for naive Bayes (−0.217), and albumin for random forest (+0.061).](docs/assets/graphrag-qa.png)
+
+*Adapted from the [reference answer to test question 101](data/test.json#L3003). For each model, the top biomarker has the largest absolute SHAP value for this case.*
+
+We turned predictions and SHAP feature contributions from four classifiers trained at five class ratios into a Neo4j graph. The case study uses NHANES data. A language model breaks a question into smaller requests, queries the graph, and explains what the retrieved records show.
 
 A system can fail twice. It can leave a request out of its plan. It can also produce a valid database query that retrieves the wrong evidence. We tested these stages separately on **100 questions with familiar patterns and 100 with unseen patterns**.
 
