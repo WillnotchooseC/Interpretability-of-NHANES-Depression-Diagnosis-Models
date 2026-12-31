@@ -2,10 +2,34 @@ cff-version: 1.2.0
 message: If your work draws on the method or results in this paper, the publication details are
   below. For software reuse, please also identify the exact release or commit used.
 type: software
-title: Interpretability-of-NHANES-Depression-Diagnosis-Models
+title: Explainable AI with SHAP and GraphRAG
 authors:
 - name: Interpretability-of-NHANES-Depression-Diagnosis-Models contributors
 repository-code: https://github.com/WillnotchooseC/Interpretability-of-NHANES-Depression-Diagnosis-Models
+abstract: >-
+  Research code for conversational explainable AI. We fine-tune Qwen3-8B-Base
+  to break complex questions into graph retrieval and aggregation steps.
+  The experiments compare mixed and progressive supervised fine-tuning for
+  question decomposition, then compare few-shot prompting and GraphRAG
+  with fixed plans. The case study uses a knowledge graph of depression
+  predictions and SHAP feature attributions from models trained on NHANES data.
+keywords:
+  - explainable AI
+  - conversational XAI
+  - SHAP
+  - GraphRAG
+  - question decomposition
+  - multi-step reasoning
+  - query planning
+  - progressive supervised fine-tuning
+  - curriculum learning
+  - large language models
+  - knowledge graph question answering
+  - medical machine learning
+  - model interpretability
+  - feature attribution
+  - depression prediction
+  - NHANES
 preferred-citation:
   type: article
   title: Enhancing Interpretability of Depression Diagnosis Models With LLM-Generated Chain-of-Thought
