@@ -1,0 +1,6 @@
+/data/
+/nhanes_model/
+.env
+.env.*
+__pycache__/
+*.log

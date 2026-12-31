@@ -1,3 +1,6 @@
+> **Exploratory branch** · [SFT and GRPO study](research/grpo/README.md) · [Six experiments](research/grpo/six-experiments.csv) · [Training code](research/grpo/historical/README.md)
+> These early experiments were omitted from the published article. The paper experiments are documented below.
+
 # Explaining model predictions with GraphRAG
 
 [**Enhancing Interpretability of Depression Diagnosis Models With LLM-Generated Chain-of-Thought Explanations**](https://ieeexplore.ieee.org/document/11789567)
